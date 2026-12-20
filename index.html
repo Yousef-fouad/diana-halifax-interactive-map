@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Diana Conference — Halifax Map</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#map">Skip to map</a>
+
+<div class="draft-banner" data-i18n="draftBanner">DRAFT — FOR INTERNAL REVIEW</div>
+
+<header class="app-header">
+  <div class="title-block">
+    <h1 data-i18n="headerTitle">Diana International Research Conference</h1>
+    <p data-i18n="headerSubtitle">Interactive Halifax Map</p>
+  </div>
+  <div class="header-actions">
+    <button class="btn small" id="use-my-location" data-i18n="useMyLocation">Use my location</button>
+    <button class="btn small" id="qr-code-btn" data-i18n="qrCode">QR code</button>
+    <button class="btn small" id="print-map-btn" data-i18n="printMap">Print map</button>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button data-lang="en" aria-pressed="true">EN</button>
+      <button data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+  </div>
+</header>
+
+<div class="app-body has-banner">
+  <aside id="sidebar">
+    <div class="sidebar-section">
+      <input type="text" id="search-box" data-i18n-placeholder="searchPlaceholder" placeholder="Search locations…">
+      <ul id="search-results"></ul>
+    </div>
+
+    <div class="sidebar-section">
+      <h2 data-i18n="filtersHeading">Filter by category</h2>
+      <div id="filters-wrap"></div>
+      <label class="filter-row">
+        <input type="checkbox" id="favorites-only">
+        <span data-i18n="favoritesOnly">Favorites only</span>
+      </label>
+    </div>
+
+    <div class="sidebar-section">
+      <h2 data-i18n="routesHeading">Walking routes</h2>
+      <button class="btn small" id="route-toggle-seaport" aria-pressed="false" data-i18n="routeToggleSeaport">Show route: Campus → Pier 21</button><br><br>
+      <button class="btn small" id="route-toggle-marque" aria-pressed="false" data-i18n="routeToggleMarque">Show route: Campus → Queen's Marque</button>
+    </div>
+
+    <div class="sidebar-section planner-section">
+      <h2 data-i18n="plannerHeading">Route planner</h2>
+      <div class="planner-row">
+        <label data-i18n="plannerFrom">From</label>
+        <select id="planner-from"></select>
+      </div>
+      <div class="planner-row">
+        <label data-i18n="plannerTo">To</label>
+        <select id="planner-to"></select>
+      </div>
+      <button class="btn small" id="planner-submit" data-i18n="plannerButton">Show walking route</button>
+      <div id="planner-result"></div>
+    </div>
+
+    <div class="sidebar-section" style="flex:1; display:flex; flex-direction:column; min-height:0; padding-bottom:0;">
+      <h2 data-i18n="locationsHeading">Locations</h2>
+      <ul id="locations-list"></ul>
+    </div>
+
+    <div class="directory-link">
+      <a href="directory.html" data-i18n="directoryLink">View plain-text location directory</a>
+    </div>
+  </aside>
+
+  <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">☰</button>
+
+  <div id="map-wrapper" style="flex:1; position:relative; display:flex;">
+    <div id="map"></div>
+    <div class="map-legend" id="map-legend"></div>
+    <div class="leaflet-control" style="position:absolute; top:10px; right:10px; z-index:850; display:flex; flex-direction:column; gap:4px;">
+      <button class="btn small" id="reset-view" data-i18n="resetView">Reset view</button>
+      <button class="btn small" id="fullscreen-btn" data-i18n="fullscreen">Fullscreen</button>
+    </div>
+  </div>
+</div>
+
+<div id="qr-modal">
+  <div class="modal-box">
+    <button class="close-x" data-close-modal aria-label="Close">×</button>
+    <h3 data-i18n="qrCode">QR code</h3>
+    <p data-i18n="qrCodeCaption">Scan to open this map on your phone.</p>
+    <div id="qr-code-target"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/vendor-qrcode.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

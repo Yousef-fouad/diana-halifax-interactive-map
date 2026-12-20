@@ -1,0 +1,238 @@
+{
+  "generated_from": "Reused from the Dalhousie/Halifax campus-to-waterfront map project (OpenStreetMap-derived coordinates and building footprints).",
+  "locations": [
+    {
+      "id": "killam-library",
+      "category": "campus",
+      "confirmed_venue": true,
+      "name": "Killam Memorial Library",
+      "lat": 44.6374101,
+      "lon": -63.5910584,
+      "address": { "en": "6225 University Avenue, Halifax, NS B3H 4H8", "fr": "6225, avenue University, Halifax (N.-É.) B3H 4H8" },
+      "description": {
+        "en": "Dalhousie University's main library, on the Studley campus.",
+        "fr": "Bibliothèque principale de l'Université Dalhousie, sur le campus Studley."
+      },
+      "hours_note": {
+        "en": "Term-time hours vary (typically ~8am–11pm weekdays, shorter on weekends; extended during exams). See official hours page.",
+        "fr": "Les heures varient selon la session (habituellement ~8 h–23 h en semaine, horaire réduit la fin de semaine; heures prolongées pendant les examens). Voir la page officielle des heures."
+      },
+      "accessibility": {
+        "en": "All floors wheelchair accessible; accessible washrooms on main and 2nd floors; accessible main and rear entrances; Student Accessibility Centre on-site (Room G28).",
+        "fr": "Tous les étages sont accessibles en fauteuil roulant; toilettes accessibles au rez-de-chaussée et au 2e étage; entrées principale et arrière accessibles; Centre d'accessibilité étudiant sur place (salle G28)."
+      },
+      "website": "https://libraries.dal.ca/hours-locations/killam.html",
+      "source_note": "Hours/accessibility verified via libraries.dal.ca (Dec 2026); confirm current hours on the official page."
+    },
+    {
+      "id": "risley-hall",
+      "category": "campus_highlight",
+      "confirmed_venue": true,
+      "name": "Risley Hall",
+      "lat": 44.6362183,
+      "lon": -63.5889257,
+      "address": { "en": "1233 LeMarchant Street, Halifax, NS", "fr": "1233, rue LeMarchant, Halifax (N.-É.)" },
+      "description": {
+        "en": "Co-ed Dalhousie University student residence, at the corner of LeMarchant and South Streets.",
+        "fr": "Résidence étudiante mixte de l'Université Dalhousie, à l'angle des rues LeMarchant et South."
+      },
+      "hours_note": {
+        "en": "Student residence — not open to the public; no public visiting hours.",
+        "fr": "Résidence étudiante — fermée au public; aucune heure de visite publique."
+      },
+      "accessibility": {
+        "en": "Campus residence building; contact Dalhousie Housing & Residence Life for specific accessibility accommodations.",
+        "fr": "Bâtiment résidentiel du campus; contactez le Service du logement de Dalhousie pour les mesures d'accessibilité particulières."
+      },
+      "website": "https://www.dal.ca/life-at-dal/housing/residences/halifax-campus/risley-hall.html",
+      "source_note": "Verified via dal.ca residence pages (Dec 2026)."
+    },
+    {
+      "id": "lemarchant-place",
+      "category": "campus_highlight",
+      "confirmed_venue": true,
+      "name": "LeMarchant Place",
+      "lat": 44.6360576,
+      "lon": -63.589884,
+      "address": { "en": "1246 LeMarchant Street, Halifax, NS", "fr": "1246, rue LeMarchant, Halifax (N.-É.)" },
+      "description": {
+        "en": "Dalhousie residence and student-services building — houses the International Centre, Welcome Centre, Admissions Office and Student Health & Wellness on its lower floors.",
+        "fr": "Résidence et bâtiment de services aux étudiants de Dalhousie — abrite le Centre international, le Centre d'accueil, le Bureau des admissions et Santé et mieux-être étudiants aux étages inférieurs."
+      },
+      "hours_note": {
+        "en": "Residence floors are not open to the public; ground-floor student-services offices generally keep weekday business hours.",
+        "fr": "Les étages résidentiels sont fermés au public; les bureaux de services aux étudiants du rez-de-chaussée suivent généralement les heures ouvrables en semaine."
+      },
+      "accessibility": {
+        "en": "Contact Dalhousie Housing & Residence Life for specific accessibility accommodations.",
+        "fr": "Contactez le Service du logement de Dalhousie pour les mesures d'accessibilité particulières."
+      },
+      "website": "https://www.dal.ca/campus_life/residence_housing/residence/halifax-campus/res-buildings-halifax/lemarchant-place.html",
+      "source_note": "Verified via dal.ca residence pages (Dec 2026)."
+    },
+    {
+      "id": "student-union-building",
+      "category": "campus",
+      "confirmed_venue": true,
+      "name": "Student Union Building (SUB)",
+      "lat": 44.6367576,
+      "lon": -63.5891673,
+      "address": { "en": "6136 University Avenue, Halifax, NS", "fr": "6136, avenue University, Halifax (N.-É.)" },
+      "description": {
+        "en": "Hub for student services, food vendors and the Dalhousie Student Union, on the Studley campus.",
+        "fr": "Pôle des services aux étudiants, de restauration et de l'association étudiante de Dalhousie, sur le campus Studley."
+      },
+      "hours_note": {
+        "en": "Building open daily 6am–midnight (per DSU); individual services/vendors keep their own hours.",
+        "fr": "Bâtiment ouvert tous les jours de 6 h à minuit (selon la DSU); les services et commerces individuels ont leurs propres heures."
+      },
+      "accessibility": {
+        "en": "Accessible entrance and access to all floors.",
+        "fr": "Entrée accessible et accès à tous les étages."
+      },
+      "website": "https://www.dsu.ca/student-union-building",
+      "source_note": "Hours verified via dsu.ca (Dec 2026)."
+    },
+    {
+      "id": "dalhousie-arts-centre",
+      "category": "campus",
+      "confirmed_venue": true,
+      "name": "Dalhousie Arts Centre",
+      "lat": 44.6379088,
+      "lon": -63.5885572,
+      "address": { "en": "6101 University Avenue, Halifax, NS", "fr": "6101, avenue University, Halifax (N.-É.)" },
+      "description": {
+        "en": "Performing-arts venue on the Studley campus, home to the Rebecca Cohn Auditorium, Dalhousie Art Gallery and Sir James Dunn Theatre.",
+        "fr": "Salle de spectacle du campus Studley, qui abrite l'auditorium Rebecca Cohn, la galerie d'art Dalhousie et le théâtre Sir James Dunn."
+      },
+      "hours_note": {
+        "en": "Box office: Wed–Sat 12–4pm in person/by phone, plus 1 hour before showtimes; tickets online 24/7.",
+        "fr": "Billetterie : mercredi-samedi de 12 h à 16 h en personne ou par téléphone, et 1 heure avant les représentations; billets en ligne 24 h/24."
+      },
+      "accessibility": {
+        "en": "Accessible ramp/barrier-free entrance at 6101 University Ave; 8 wheelchair spaces in Rebecca Cohn Auditorium (book via box office); accessible washrooms (Levels 2 & 4) and elevator; assisted-listening system; Access2 program accepted.",
+        "fr": "Rampe accessible et entrée sans obstacle au 6101, avenue University; 8 places pour fauteuils roulants dans l'auditorium Rebecca Cohn (réservation via la billetterie); toilettes accessibles (niveaux 2 et 4) et ascenseur; système d'aide à l'écoute; programme Accès 2 accepté."
+      },
+      "website": "https://www.dal.ca/dept/arts-centre.html",
+      "source_note": "Hours/accessibility verified via dal.ca/dept/arts-centre (Dec 2026)."
+    },
+    {
+      "id": "westin-nova-scotian",
+      "category": "hotel",
+      "confirmed_venue": true,
+      "name": "Westin Nova Scotian",
+      "lat": 44.6403272,
+      "lon": -63.5683188,
+      "address": { "en": "1181 Hollis Street, Halifax, NS B3H 2P6", "fr": "1181, rue Hollis, Halifax (N.-É.) B3H 2P6" },
+      "description": {
+        "en": "Historic waterfront hotel in Halifax's Seaport District.",
+        "fr": "Hôtel historique en bordure de mer dans le quartier Seaport de Halifax."
+      },
+      "hours_note": {
+        "en": "Hotel — front desk/services available 24/7.",
+        "fr": "Hôtel — réception et services disponibles 24 h/24."
+      },
+      "accessibility": {
+        "en": "Wheelchair-accessible rooms with roll-in showers, accessible parking, entrance ramp, elevators, Braille/raised signage, accessible restaurant and public washrooms. Accessible features vary by request/availability — contact the hotel directly to confirm.",
+        "fr": "Chambres accessibles en fauteuil roulant avec douches de plain-pied, stationnement accessible, rampe d'entrée, ascenseurs, signalisation en braille, restaurant et toilettes publiques accessibles. Les caractéristiques varient selon la demande et la disponibilité — contactez l'hôtel directement pour confirmer."
+      },
+      "website": "https://www.marriott.com/en-us/hotels/yhzwi-the-westin-nova-scotian/overview/",
+      "source_note": "Verified via marriott.com and third-party accessibility listings (Dec 2026); confirm specifics directly with hotel."
+    },
+    {
+      "id": "pier-21",
+      "category": "museum",
+      "confirmed_venue": true,
+      "name": {
+        "en": "Canadian Museum of Immigration at Pier 21",
+        "fr": "Musée canadien de l'immigration du Quai 21"
+      },
+      "lat": 44.6377469,
+      "lon": -63.5660537,
+      "address": { "en": "1055 Marginal Road, Halifax, NS B3H 4P7", "fr": "1055, chemin Marginal, Halifax (N.-É.) B3H 4P7" },
+      "description": {
+        "en": "National museum and historic site on the Halifax waterfront, telling the story of immigration to Canada.",
+        "fr": "Musée national et lieu historique sur le front de mer de Halifax, racontant l'histoire de l'immigration au Canada."
+      },
+      "hours_note": {
+        "en": "Open daily, year-round (hours vary seasonally — check pier21.ca for current times). Admission charged; Indigenous Peoples enter free; Parks Canada/museum passes accepted.",
+        "fr": "Ouvert tous les jours, toute l'année (heures variables selon la saison — consultez pier21.ca pour les heures actuelles). Admission payante; entrée gratuite pour les peuples autochtones; passes de Parcs Canada et du musée acceptés."
+      },
+      "accessibility": {
+        "en": "Fully wheelchair accessible with elevators throughout, accessible washrooms, free wheelchair loans, reserved theatre seating, audio guides, and NaviLens wayfinding in 42 languages. Service animals welcome.",
+        "fr": "Entièrement accessible en fauteuil roulant, ascenseurs partout, toilettes accessibles, prêt gratuit de fauteuils roulants, sièges réservés au théâtre, audioguides et système de repérage NaviLens en 42 langues. Animaux d'assistance bienvenus."
+      },
+      "website": "https://pier21.ca/",
+      "source_note": "Hours/accessibility verified via pier21.ca and NaviLens case study (Dec 2026)."
+    },
+    {
+      "id": "garrison-brewing",
+      "category": "brewery",
+      "confirmed_venue": true,
+      "name": "Garrison Brewing Company (Seaport Taproom)",
+      "lat": 44.6397075,
+      "lon": -63.5663632,
+      "address": { "en": "1149 Marginal Road, Halifax, NS B3H 4P7", "fr": "1149, chemin Marginal, Halifax (N.-É.) B3H 4P7" },
+      "description": {
+        "en": "Nova Scotia craft brewery taproom and retail store in the Seaport District, next to the Seaport Farmers' Market.",
+        "fr": "Brasserie artisanale néo-écossaise et boutique dans le quartier Seaport, à côté du marché fermier Seaport."
+      },
+      "hours_note": {
+        "en": "Mon–Thu 10am–8pm, Fri–Sat 10am–9pm, Sun 10am–8pm.",
+        "fr": "Lun-jeu de 10 h à 20 h, ven-sam de 10 h à 21 h, dim de 10 h à 20 h."
+      },
+      "accessibility": {
+        "en": "Ground-level retail/taproom space; contact the taproom directly to confirm specific accessibility accommodations.",
+        "fr": "Espace de vente et de dégustation de plain-pied; contactez directement la brasserie pour confirmer les mesures d'accessibilité."
+      },
+      "website": "https://www.garrisonbrewing.com/pages/taproom-info",
+      "source_note": "Hours verified via garrisonbrewing.com/pages/taproom-info (Dec 2026)."
+    },
+    {
+      "id": "cable-wharf-kitchen-patio",
+      "category": "dining",
+      "confirmed_venue": true,
+      "name": "Cable Wharf Kitchen & Patio",
+      "lat": 44.6484945,
+      "lon": -63.5712626,
+      "address": { "en": "1751 Lower Water Street, Halifax, NS B3J 1S5", "fr": "1751, rue Lower Water, Halifax (N.-É.) B3J 1S5" },
+      "description": {
+        "en": "Waterfront restaurant and patio at Queen's Marque, on Halifax's furthest-reaching wharf.",
+        "fr": "Restaurant et terrasse en bordure de mer à Queen's Marque, sur le quai le plus avancé de Halifax."
+      },
+      "hours_note": {
+        "en": "Hours vary seasonally (fall/winter: dinner Wed–Sun from 5pm; summer: lunch & dinner daily). Confirm current hours on the official site — listings vary.",
+        "fr": "Les heures varient selon la saison (automne-hiver : souper mercredi-dimanche dès 17 h; été : dîner et souper tous les jours). Confirmez les heures actuelles sur le site officiel — les sources varient."
+      },
+      "accessibility": {
+        "en": "Ground-level waterfront restaurant at Queen's Marque; contact the restaurant directly to confirm specific accessibility accommodations.",
+        "fr": "Restaurant de plain-pied en bordure de mer à Queen's Marque; contactez le restaurant directement pour confirmer les mesures d'accessibilité."
+      },
+      "website": "https://www.rcr.ca/restaurants/cable-wharf-kitchen-patio/",
+      "source_note": "Hours verified via rcr.ca (Dec 2026); other listings show different hours — confirm before travel."
+    },
+    {
+      "id": "tall-ship-silva",
+      "category": "ship",
+      "confirmed_venue": true,
+      "name": "Tall Ship Silva",
+      "lat": 44.6496031,
+      "lon": -63.5700263,
+      "address": { "en": "Cable Wharf, 1751 Lower Water Street, Halifax, NS B3J 1S5", "fr": "Cable Wharf, 1751, rue Lower Water, Halifax (N.-É.) B3J 1S5" },
+      "description": {
+        "en": "Tall-ship sailing cruise on Halifax Harbour, departing from Cable Wharf (operated by Ambassatours/Gray Line).",
+        "fr": "Croisière à voile sur le port de Halifax, au départ de Cable Wharf (exploitée par Ambassatours/Gray Line)."
+      },
+      "hours_note": {
+        "en": "Seasonal operation (approx. May–October); specific sailing times vary by day — see official booking site.",
+        "fr": "Exploitation saisonnière (environ de mai à octobre); les heures de départ varient selon le jour — voir le site officiel de réservation."
+      },
+      "accessibility": {
+        "en": "Not wheelchair accessible — boarding requires 8–10 stairs and an inclined gangway; washrooms are below deck via stairs. Service animals permitted.",
+        "fr": "Non accessible en fauteuil roulant — l'embarquement nécessite 8 à 10 marches et une passerelle inclinée; les toilettes sont sous le pont, accessibles par des escaliers. Animaux d'assistance autorisés."
+      },
+      "website": "https://www.ambassatours.com/tours-experiences/tall-ship-silva-sailing-cruise",
+      "source_note": "Schedule/accessibility verified via ambassatours.com (Dec 2026)."
+    }
+  ]
+}

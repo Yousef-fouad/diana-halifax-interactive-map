@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Diana Conference — Location Directory</title>
+<link rel="stylesheet" href="assets/css/theme.css">
+<style>
+  html { background: var(--color-bg); color-scheme: light; }
+  body { font-family: var(--font-main); max-width: 760px; margin: 0 auto; padding: 24px; color: var(--color-text); background: var(--color-bg); }
+  .draft-banner { background: #7a1f1f; color: #fff; text-align: center; font-weight: 700; padding: 6px 12px; font-size: 13px; margin: -24px -24px 20px; }
+  h1 { font-size: 20px; }
+  .lang-toggle button { padding: 6px 12px; border: 1px solid var(--color-border); background: #fff; cursor: pointer; font-size: 13px; }
+  .lang-toggle button[aria-pressed="true"] { background: var(--color-header-bg); color: #fff; }
+  .entry { border-bottom: 1px solid var(--color-border); padding: 14px 0; }
+  .entry h2 { font-size: 16px; margin: 0 0 4px; }
+  .entry p { margin: 3px 0; font-size: 13.5px; }
+  .entry .label { font-weight: 600; }
+  a.back { display: inline-block; margin-top: 20px; }
+  @media print { .lang-toggle, a.back, .draft-banner { display: none; } }
+</style>
+</head>
+<body>
+<div class="draft-banner">DRAFT — FOR INTERNAL REVIEW. This preview link is publicly accessible.</div>
+<h1>Diana International Research Conference — Location Directory</h1>
+<div class="lang-toggle" role="group" aria-label="Language">
+  <button data-lang="en" aria-pressed="true">EN</button>
+  <button data-lang="fr" aria-pressed="false">FR</button>
+</div>
+<div id="entries"></div>
+<a class="back" href="index.html">← Back to interactive map</a>
+
+<script src="assets/js/i18n.js"></script>
+<script>
+  function locName(loc) { return typeof loc.name === "object" ? (loc.name[I18nState.lang] || loc.name.en) : loc.name; }
+  function render(locations) {
+    const labels = {
+      en: { address: "Address", hours: "Hours", accessibility: "Accessibility", website: "Website" },
+      fr: { address: "Adresse", hours: "Heures", accessibility: "Accessibilité", website: "Site web" },
+    }[I18nState.lang];
+    document.getElementById("entries").innerHTML = locations.map((loc) => `
+      <div class="entry">
+        <h2>${locName(loc)}</h2>
+        <p><span class="label">${labels.address}:</span> ${loc.address[I18nState.lang] || loc.address.en}</p>
+        <p><span class="label">${labels.hours}:</span> ${loc.hours_note[I18nState.lang] || loc.hours_note.en}</p>
+        <p><span class="label">${labels.accessibility}:</span> ${loc.accessibility[I18nState.lang] || loc.accessibility.en}</p>
+        <p><span class="label">${labels.website}:</span> <a href="${loc.website}" target="_blank" rel="noopener">${loc.website}</a></p>
+      </div>`).join("");
+    document.title = I18nState.lang === "fr" ? "Conférence Diana — Répertoire des lieux" : "Diana Conference — Location Directory";
+  }
+  document.querySelectorAll(".lang-toggle button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === I18nState.lang ? "true" : "false"));
+  let LOCATIONS = [];
+  fetch("assets/data/locations.json").then((r) => r.json()).then((d) => { LOCATIONS = d.locations; render(LOCATIONS); });
+  document.querySelectorAll(".lang-toggle button").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      I18nState.setLang(btn.dataset.lang);
+      document.querySelectorAll(".lang-toggle button").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      render(LOCATIONS);
+    });
+  });
+</script>
+</body>
+</html>

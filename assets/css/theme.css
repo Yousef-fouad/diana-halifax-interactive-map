@@ -1,0 +1,26 @@
+/* Diana Halifax Interactive Map — theme tokens.
+   Swap these values for official Diana conference branding when supplied;
+   nothing else in the CSS/JS needs to change. */
+:root {
+  --color-header-bg: #102a43;
+  --color-header-fg: #ffffff;
+  --color-header-sub: #9fb3c8;
+  --color-accent: #c0392b;
+  --color-bg: #f5f7f9;
+  --color-panel-bg: #ffffff;
+  --color-border: #d9e0e6;
+  --color-text: #1a1a1a;
+  --color-text-muted: #5b6b78;
+  --color-link: #154d74;
+
+  --cat-campus_highlight: #8a1f1f;
+  --cat-campus: #2c5f2d;
+  --cat-hotel: #9b6b1f;
+  --cat-museum: #5b2a86;
+  --cat-brewery: #b5651d;
+  --cat-dining: #1f6f78;
+  --cat-ship: #1f6f78;
+
+  --font-main: "Segoe UI", Arial, Helvetica, sans-serif;
+  --radius: 6px;
+}
