@@ -1,9 +1,7 @@
 # Diana Conference — Interactive Halifax Map
 
-**Status: DRAFT — for internal review only.** This site is published at a
-public GitHub Pages URL as soon as Pages is enabled on this repo; the link is
-not private, so do not send it to attendees or load it into Cvent until the
-conference team has signed off and this notice is removed.
+**Status: Approved for public / attendee use.** Published at a public GitHub
+Pages URL.
 
 ## What this is
 
@@ -82,5 +80,4 @@ Then open `http://localhost:8080/`.
    root folder.
 3. GitHub serves the site at `https://<org-or-user>.github.io/diana-halifax-interactive-map/`.
 
-Removing the draft banner and `noindex` meta tag / `robots.txt` block should
-wait for explicit conference-team approval before any wider distribution.
+Live at `https://yousef-fouad.github.io/diana-halifax-interactive-map/`.
